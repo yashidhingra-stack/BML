@@ -1,0 +1,8 @@
+{
+  "name": "Remix BML Interlock Tiles \u0026 Paver Blocks",
+  "description": "Official website for BML (Bhagat Manohar Lal) - Premium Manufacturer \u0026 Supplier of Interlock Tiles, Cemented Tiles, Paver Blocks \u0026 Concrete Products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
